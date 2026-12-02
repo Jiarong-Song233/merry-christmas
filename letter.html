@@ -9,16 +9,16 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="有人给你写了一封信">
 <meta property="og:description" content="它藏在一棵圣诞树里，点开看看。">
-<meta property="og:image" content="https://jiarong-song233.github.io/light-tree/og.jpg">
+<meta property="og:image" content="https://jiarong-song233.github.io/a-tree-for-you/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:url" content="https://jiarong-song233.github.io/light-tree/letter.html">
+<meta property="og:url" content="https://jiarong-song233.github.io/a-tree-for-you/letter.html">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="apple-touch-icon" href="./icon.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23050A18'/%3E%3Cpath d='M16 4 9 14h4l-6 8h7v5h4v-5h7l-6-8h4z' fill='%23FFC46B'/%3E%3C/svg%3E">
-  <script type="module" crossorigin src="./assets/index-ByBteqo1.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/photo-CxogOUU1.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-CRH62Tx8.css">
+  <script type="module" crossorigin src="./assets/index-Bcoy5ivb.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/photo-C9VaPrro.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-BZLflv5q.css">
 </head>
 <body>
 <canvas id="stage" aria-label="光粒子组成的圣诞树。轻点会绽放烟花，长按再松开会让整棵树散成星河。"></canvas>
@@ -27,12 +27,18 @@
   <p>这台设备的浏览器无法绘制粒子场景。请更新浏览器，或换一台设备打开。</p>
 </div>
 <p id="count"></p>
-<div id="links" inert><a id="write" href="./make.html" target="_blank" rel="noopener">写一封，送给别人</a><button id="shoot" type="button">存一张合影</button></div>
+<div id="links" inert><a id="write" href="./make.html" target="_blank" rel="noopener">写一封信</a><button id="shoot" type="button">留张合影</button></div>
 <p id="letter" class="sr" aria-live="polite"></p>
 <button id="sound" type="button" aria-label="开启声音" aria-pressed="false">
   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17.5V6l9-2v11.5"/><circle cx="6.6" cy="17.5" r="2.4"/><circle cx="15.6" cy="15.5" r="2.4"/><path class="slash" d="M4 4l16 16"/></svg>
 </button>
-<div id="gate"><p id="gate-to" hidden></p><p id="gate-from" hidden></p><button id="enter" type="button" disabled>雪正在落下</button><button id="enter-alt" type="button" hidden>静音进入</button></div>
+<div id="gate">
+  <h1 id="gate-title"></h1>
+  <div id="envelope"><i id="env-back"></i><i id="env-sheet"></i><i id="env-front"></i><i id="env-flap"></i><p id="gate-to"></p><p id="gate-from"></p></div>
+  <button id="enter" type="button" disabled aria-label="雪正在落下"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 8 8h2.2L6 14h2.6L4.500 19.500H10.800V23h2.400v-3.500h6.300L15.400 14H18l-4.200-6H16z"/></svg></button>
+  <p id="gate-hint">雪正在落下</p>
+  <button id="enter-alt" type="button" hidden>静音进入</button>
+</div>
 <p id="lost" role="status" hidden></p>
 <dialog id="photo"><img id="photo-img" alt=""><p id="photo-tip"></p><div><a id="photo-save" href="#">保存图片</a><button id="photo-close" type="button">关闭</button></div></dialog>
 </body>
