@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#050A18">
+<meta name="description" content="写一封藏在圣诞树里的信，生成链接发给对方。">
+<title>写一封圣诞信</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="写一封圣诞信">
+<meta property="og:description" content="写一封藏在圣诞树里的信，生成链接发给对方。">
+<meta property="og:image" content="https://jiarong-song233.github.io/light-tree/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://jiarong-song233.github.io/light-tree/make.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23050A18'/%3E%3Cpath d='M16 4 9 14h4l-6 8h7v5h4v-5h7l-6-8h4z' fill='%23FFC46B'/%3E%3C/svg%3E">
+<style>*{box-sizing:border-box;margin:0}body{color:#f3e7cf;background:radial-gradient(90% 60% at 50% 110%,#2a2116 0,#0e2038 45%,#050a18 100%) fixed;place-items:center;min-height:100dvh;padding:32px 20px;font:17px/1.8 Songti SC,Noto Serif SC,Source Han Serif SC,STSong,SimSun,serif;display:grid}form{gap:22px;width:min(100%,460px);display:grid}h1{font-size:28px;font-weight:600;line-height:1.3}p{color:#aebccd;font-size:15px}label{color:#d9c9a6;gap:4px;font-size:15px;display:grid}input,textarea{font:inherit;color:#fff3dc;resize:vertical;background:0 0;border:0;border-bottom:1px solid #6d6753;border-radius:0;width:100%;padding:6px 2px;font-size:18px}input:focus,textarea:focus{border-bottom:2px solid #ffc46b;outline:none;padding-bottom:5px}textarea{min-height:132px}.row{flex-wrap:wrap;gap:14px;display:flex}button,a.btn{font:inherit;color:#1c1508;cursor:pointer;background:#ffc46b;border:1px solid #ffc46b;border-radius:24px;min-height:48px;padding:8px 24px;text-decoration:none}a.btn{color:#ffc46b;background:0 0}button:focus-visible,a:focus-visible{outline-offset:3px;outline:2px solid #fff3dc}output{color:#8fd8e8;word-break:break-all;-webkit-user-select:all;user-select:all;min-height:1.8em;font-size:15px}#share{justify-items:center;gap:12px;display:grid}#share[hidden]{display:none}#qr{width:220px;height:220px}#url{color:#8fd8e8;min-height:0;font-size:14px}</style>
+  <script type="module" crossorigin src="./assets/make-CEzPt44J.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/photo-CxogOUU1.js">
+</head>
+<body>
+<form id="f">
+  <h1>写一封圣诞信</h1>
+  <p>树长成之后，光粒子会把它一行行写在夜空里。内容只存在链接中，不会上传。</p>
+  <label>写给<input name="to" maxlength="20" autocomplete="off"></label>
+  <label>想说的话<textarea name="msg" maxlength="120" placeholder="最多 120 字，可以换行"></textarea></label>
+  <label>署名<input name="from" maxlength="20" autocomplete="off"></label>
+  <div class="row"><button type="submit">复制链接</button><a class="btn" id="see" target="_blank" href="./">打开看看</a></div>
+  <output id="o" aria-live="polite"></output>
+  <div id="share" hidden><canvas id="qr" width="480" height="480"></canvas><p id="share-tip"></p><textarea id="url" readonly rows="3"></textarea></div>
+</form>
+</body>
+</html>
