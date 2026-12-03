@@ -4,32 +4,32 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#050A18">
-<meta name="description" content="写一封藏在圣诞树里的信，生成链接发给对方。">
+<meta name="description" content="写几句话，生成一张圣诞海报发给朋友。">
 <title>写一封圣诞信</title>
 <meta property="og:type" content="website">
 <meta property="og:title" content="写一封圣诞信">
-<meta property="og:description" content="写一封藏在圣诞树里的信，生成链接发给对方。">
+<meta property="og:description" content="写几句话，生成一张圣诞海报发给朋友。">
 <meta property="og:image" content="https://jiarong-song233.github.io/a-tree-for-you/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://jiarong-song233.github.io/a-tree-for-you/make.html">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23050A18'/%3E%3Cpath d='M16 4 9 14h4l-6 8h7v5h4v-5h7l-6-8h4z' fill='%23FFC46B'/%3E%3C/svg%3E">
-  <script type="module" crossorigin src="./assets/make-Dkv97WvS.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/photo-3VZ1dZH-.js">
-  <link rel="stylesheet" crossorigin href="./assets/make-C4bTHUmL.css">
+  <script type="module" crossorigin src="./assets/make-CTuFurQ5.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/qrcode-BwuTlHbn.js">
+  <link rel="stylesheet" crossorigin href="./assets/make-DPO49Kea.css">
 </head>
 <body>
 <form id="f">
   <h1>写一封圣诞信</h1>
-  <p>树长成以后，光会替你把这些话写在夜空里。内容只在链接里，不会上传。</p>
+  <p>写完会生成一个链接和一张海报，发给对方就能打开。内容只在链接里，不会上传。</p>
   <label class="line"><span>写给</span><input name="to" maxlength="20" autocomplete="off"></label>
   <label><span class="sr">想说的话</span><textarea name="msg" maxlength="120" placeholder="最多 120 字，可以换行"></textarea></label>
   <label class="line sign"><span>署名</span><input name="from" maxlength="20" autocomplete="off"></label>
   <fieldset id="gifts"><legend></legend><p></p></fieldset>
-  <div class="row"><button type="submit">封好，复制链接</button><a class="btn" id="see" target="_blank" href="./">打开看看</a></div>
+  <div class="row"><button type="submit">生成海报和链接</button><a class="btn" id="see" target="_blank" href="./">预览</a></div>
   <output id="o" aria-live="polite"></output>
-  <div id="share" hidden><canvas id="qr" width="480" height="480"></canvas><p id="share-tip"></p><textarea id="url" readonly rows="3"></textarea></div>
+  <div id="share" hidden><img id="poster" alt=""><div><p id="share-tip"></p><a id="save" class="btn" download="christmas-letter.jpg" href="#">保存海报</a><button id="copy" type="button">复制链接</button></div><textarea id="url" readonly rows="3"></textarea></div>
 </form>
 </body>
 </html>
